@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-__version__ = "0.1.8-rc1"
+__version__ = "0.1.8"
 
 
 def get_version() -> str:
